@@ -1,0 +1,8 @@
+.venv
+.env
+*.pyc
+__pycache__
+consolidated.00.pth
+params.json
+tokenizer.model
+.env.template
